@@ -1,3 +1,8 @@
+<<<<<<< HEAD
 time
 datetime==6.0
+=======
+time
+datetime==6.0
+>>>>>>> 4d0c8e9d0fbe139d08eeb792cd07ce495df9acf3
 pygame==2.5.8
